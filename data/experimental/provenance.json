@@ -1,0 +1,19 @@
+{
+  "study_doi": "10.1021/jacsau.5c00084",
+  "source": "Researcher-provided CSVs associated with the cited study; public inclusion authorized by the contributing researcher.",
+  "modifications": "None; source bytes preserved.",
+  "files": [
+    {
+      "file": "Diblock_Micelles_ML_Raw_Data.csv",
+      "assay": "optimem",
+      "rows": 180,
+      "sha256": "8629464ee791dd0463f08ab72017039b7608985f164ffa9f2fff3acd01a3651e"
+    },
+    {
+      "file": "serum-invivo-data.csv",
+      "assay": "serum",
+      "rows": 30,
+      "sha256": "af329f06f9ea807b06d37919d85be411568f74d2ce8d8b0b03f2d7ec93453f96"
+    }
+  ]
+}

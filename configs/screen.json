@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "test_size": 0.25,
+  "group_by": "formulation",
+  "iterations": 100,
+  "workflow": "screen",
+  "data": "../data/local/prepared/optimem.csv",
+  "candidates": "../data/local/candidates.csv",
+  "output": "../runs/screen",
+  "features": "cheminformatics",
+  "target": "balanced",
+  "direction": "maximize",
+  "xi": 0.0,
+  "clip_viability": false
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "test_size": 0.25,
+  "group_by": "formulation",
+  "iterations": 100,
+  "workflow": "benchmark",
+  "data": "../data/local/prepared/optimem.csv",
+  "output": "../runs/benchmark",
+  "target": "balanced",
+  "clip_viability": false,
+  "feature_sets": [
+    "onehot",
+    "cheminformatics",
+    "experimental"
+  ],
+  "models": [
+    "gp",
+    "rf",
+    "nn"
+  ]
+}

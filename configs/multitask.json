@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "test_size": 0.25,
+  "group_by": "formulation",
+  "iterations": 100,
+  "workflow": "multitask",
+  "data": "../data/local/prepared/tasks.csv",
+  "output": "../runs/multitask",
+  "features": "combined",
+  "tasks": [
+    "optimem_transfection",
+    "serum_performance",
+    "log_in_vivo_activity"
+  ]
+}

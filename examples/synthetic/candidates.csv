@@ -1,0 +1,7 @@
+corona,amine,payload_ug,np_ratio,clogp,molecular_volume,pka,micelle_size,micelleplex_size,binding_strength,candidate_id
+Short,demo_0,0.5,15,-2.0,60,7.0,70,195,0.3,candidate_0
+Short,demo_1,0.5,15,-1.6,70,7.2,75,205,0.37,candidate_1
+Short,demo_2,0.5,15,-1.2,80,7.4,80,215,0.44,candidate_2
+Short,demo_3,0.5,15,-0.7999999999999998,90,7.6,85,225,0.51,candidate_3
+Short,demo_4,0.5,15,-0.3999999999999999,100,7.8,90,235,0.5800000000000001,candidate_4
+Short,demo_5,0.5,15,0.0,110,8.0,95,245,0.65,candidate_5

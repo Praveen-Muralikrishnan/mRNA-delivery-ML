@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mrna-delivery-ml"
+version = "0.1.0"
+description = "Reproducible ML workflows for mRNA delivery formulations"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "numpy==2.2.6", "scipy==1.15.1", "pandas==2.2.3",
+  "scikit-learn==1.6.1", "joblib==1.4.2"
+]
+
+[project.optional-dependencies]
+tutorials = ["jupyterlab>=4,<5"]
+gp = ["torch==2.5.1", "gpytorch==1.14", "botorch==0.13.0"]
+explain = ["shap==0.51.0"]
+chem = ["rdkit==2024.9.4"]
+all = ["torch==2.5.1", "gpytorch==1.14", "botorch==0.13.0", "shap==0.51.0", "rdkit==2024.9.4"]
+
+[project.scripts]
+mrna-ml = "mrna_ml.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

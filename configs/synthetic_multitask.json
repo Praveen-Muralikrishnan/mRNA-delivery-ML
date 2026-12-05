@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "test_size": 0.25,
+  "group_by": "formulation",
+  "iterations": 30,
+  "workflow": "multitask",
+  "data": "../examples/synthetic/tasks.csv",
+  "output": "../runs/synthetic_multitask",
+  "features": "combined",
+  "tasks": [
+    "task_a",
+    "task_b"
+  ]
+}
